@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="level.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 4</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body class="p-5">
+    <div class="card p-4" style="width: 22rem;">
+        <h5 class="card-title">Level 4</h5>
+        <input type="text" id="nameInput" class="form-control" placeholder="Enter your name">
+        <button id="submitbtn" class="btn btn-success mt-2">Submit</button>
+        <p id="message"></p>
+        <a href="Level3.html" class="btn btn-secondary">Back</a>
+        <a href="Level5.html" class="btn btn-primary">Next</a>
+    </div>
+
+    <script>
+        const submitBtn = document.getElementById("submitBtn");
+        const nameInput = document.getElementById("nameInput");
+        const msg = document.getElementById("message");
+
+        submitbtn.onclick = function () {
+            let name = nameInput.value.trim();
+            if (name.trim() === "") {
+                msg.innerText = "Name cannot be empty!";
+                msg.style.color = "red";
+            }
+            else {
+                msg.innerText = "Success! Hello " + name;
+                msg.style.color = "green";
+            }
+        };
+    </script>
+
+</body>
+
+</html>

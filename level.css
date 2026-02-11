@@ -1,0 +1,11 @@
+.p-5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(10, 17, 24, 0.3);
+}
